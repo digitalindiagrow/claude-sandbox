@@ -2,7 +2,7 @@
 
 A small sandbox project.
 
-This repo is used to experiement with simple workflows and utilities.
+This repo is used to experiment with simple workflows and utilities.
 
 ## Getting started
 
